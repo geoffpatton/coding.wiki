@@ -1,4 +1,4 @@
-Welcome to the codes wiki!
+Welcome to the coding wiki!
 
 This repo contains random coding that I have created over time.
 
